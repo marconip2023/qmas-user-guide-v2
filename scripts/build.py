@@ -420,7 +420,6 @@ def shell_header(home: str, catalog, current_slug: str | None) -> str:
       </ul>
     </nav>
   </div>
-  <p class="edition">Published</p>
 </header>"""
 
 
@@ -428,7 +427,7 @@ def shell_footer(catalog) -> str:
     logo = catalog["logo"]
     return (
         '<footer class="site-footer">'
-        "<p>Published QMAS User Guide.</p>"
+        "<p>QMAS User Guide</p>"
         "</footer>"
     )
 
